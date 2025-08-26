@@ -1,2 +1,0 @@
-# ryan-ddos
-Ddos tool
